@@ -467,13 +467,13 @@ const DevianPortfolio = () => {
       {/* NAVBAR */}
       <nav className="nav">
         <div className="nav__inner">
-          <span className="nav__logo">name</span>
+          <span className="nav__logo">andreev</span>
           <div className="nav__links">
             <a href="#expertise">About</a>
             <a href="#works">Blog</a>
             <a href="#contact">Documentation</a>
           </div>
-          <button className="nav__cta">CONTACT</button>
+          <button className="nav__cta">ataiza's blog</button>
         </div>
       </nav>
 
@@ -598,7 +598,8 @@ const DevianPortfolio = () => {
         <div className="contact__inner" ref={contactInnerRef}>
           <p className="contact__eyebrow">Let's work together</p>
           <h2 className="contact__cta">VIEW MY PORTFOLIO</h2>
-          <a href="mailto:hello@devian.studio" className="contact__btn">Portfolio</a>
+          <a href="mailto:hello@devian.studio" className="contact__btn">Portfolio</a> 
+          {/* edit here yung link ng portfolio mo */}
         </div>
       </section>
 
@@ -698,13 +699,13 @@ const DevianPortfolio = () => {
 
       {/* FOOTER */}
       <footer className="footer">
-        <span className="footer__logo">devian</span>
+        <span className="footer__logo">dreev</span>
         <div className="footer__links">
           <a href="#">Twitter</a>
           <a href="#">GitHub</a>
           <a href="#">LinkedIn</a>
         </div>
-        <span className="footer__copy"> 2025 devian. All rights reserved.</span>
+        <span className="footer__copy"> 2025 dreev. All rights reserved.</span>
       </footer>
     </>
   );
